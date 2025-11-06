@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "player1",
+      "description": "Quarterback throwing a football",
+      "imageUrl": "https://images.unsplash.com/photo-1614170059029-3b7422659b37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmb290YmFsbCUyMHBsYXllcnxlbnwwfHx8fDE3NjI0MTk1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football player"
+    },
+    {
+      "id": "player2",
+      "description": "Running back rushing with the ball",
+      "imageUrl": "https://images.unsplash.com/photo-1551280857-2b9bbe52acf4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb290YmFsbCUyMHBsYXllcnxlbnwwfHx8fDE3NjI0MTk1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football player"
+    },
+    {
+      "id": "player3",
+      "description": "Wide receiver catching a pass",
+      "imageUrl": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb290YmFsbCUyMHBsYXllcnxlbnwwfHx8fDE3NjI0MTk1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football player"
+    },
+    {
+      "id": "player4",
+      "description": "Tight end blocking",
+      "imageUrl": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmb290YmFsbCUyMHBsYXllcnxlbnwwfHx8fDE3NjI0MTk1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football player"
+    },
+    {
+      "id": "player5",
+      "description": "Quarterback in pocket",
+      "imageUrl": "https://images.unsplash.com/photo-1505748641491-f7ee2fd6fb4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Zm9vdGJhbGwlMjBwbGF5ZXJ8ZW58MHx8fHwxNzYyNDE5NTk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football player"
+    },
+    {
+      "id": "player6",
+      "description": "Running back juking",
+      "imageUrl": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmb290YmFsbCUyMHBsYXllcnxlbnwwfHx8fDE3NjI0MTk1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football player"
+    },
+    {
+      "id": "player7",
+      "description": "Wide receiver celebrating",
+      "imageUrl": "https://images.unsplash.com/photo-1551280857-2b9bbe52acf4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb290YmFsbCUyMHBsYXllcnxlbnwwfHx8fDE3NjI0MTk1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football player"
+    },
+    {
+      "id": "player8",
+      "description": "Tight end running a route",
+      "imageUrl": "https://images.unsplash.com/photo-1544765773-a8dce1f272f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmb290YmFsbCUyMHBsYXllcnxlbnwwfHx8fDE3NjI0MTk1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football player"
+    },
+    {
+      "id": "player9",
+      "description": "Kicker",
+      "imageUrl": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmb290YmFsbCUyMHBsYXllcnxlbnwwfHx8fDE3NjI0MTk1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football player"
+    },
+    {
+      "id": "player10",
+      "description": "Defense team huddle",
+      "imageUrl": "https://images.unsplash.com/photo-1535506197904-e5c09c0e5619?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmb290YmFsbCUyMHRlYW18ZW58MHx8fHwxNzYyNDYxNjg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football team"
+    }
+  ]
 }
